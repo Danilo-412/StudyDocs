@@ -1,0 +1,81 @@
+{
+  "storageMode": "local",
+  "checks": [
+    {
+      "check": "API и режим хранения",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "check": "Создать документ",
+      "status": 201,
+      "passed": true
+    },
+    {
+      "check": "Одинаковое исходное имя, отдельный ID",
+      "status": 201,
+      "passed": true
+    },
+    {
+      "check": "Список содержит обе записи",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "check": "Получены исходные байты и имя вложения",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "check": "Пустое название",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "check": "Неверный тип",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "check": "Недопустимое расширение",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "check": "Пустой файл",
+      "status": 400,
+      "passed": true
+    },
+    {
+      "check": "Файл превышает лимит профиля",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "check": "Изменение без заголовка приложения запрещено",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "Удаление",
+      "status": 204,
+      "passed": true
+    },
+    {
+      "check": "Нет скачивания после удаления",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "check": "Повторное удаление",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "check": "Неизвестный ID",
+      "status": 404,
+      "passed": true
+    }
+  ],
+  "passed": 15
+}

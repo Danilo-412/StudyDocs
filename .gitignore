@@ -1,0 +1,10 @@
+bin/
+obj/
+node_modules/
+backend/wwwroot/
+backend/data/
+data/
+.vs/
+*.user
+*.zip
+__pycache__/

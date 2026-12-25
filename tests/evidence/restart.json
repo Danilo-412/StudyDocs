@@ -1,0 +1,42 @@
+{
+  "passed": 9,
+  "checks": [
+    {
+      "check": "Загрузка",
+      "passed": true
+    },
+    {
+      "check": "Два файла на диске",
+      "passed": true
+    },
+    {
+      "check": "Исходные байты на диске",
+      "passed": true
+    },
+    {
+      "check": "JSON с метаданными",
+      "passed": true
+    },
+    {
+      "check": "Чужой Host отклонён",
+      "passed": true
+    },
+    {
+      "check": "Файл недоступен напрямую через сайт",
+      "passed": true
+    },
+    {
+      "check": "Запись после перезапуска",
+      "passed": true
+    },
+    {
+      "check": "Байты после перезапуска",
+      "passed": true
+    },
+    {
+      "check": "Удаление с диска",
+      "passed": true
+    }
+  ],
+  "environment": "Linux x64 / local ASP.NET Core process"
+}
